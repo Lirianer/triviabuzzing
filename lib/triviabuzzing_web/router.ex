@@ -18,6 +18,7 @@ defmodule TriviabuzzingWeb.Router do
     pipe_through :browser
 
     get "/", PageController, :home
+    post "/", PageController, :login
   end
 
   # Other scopes may use custom stacks.
