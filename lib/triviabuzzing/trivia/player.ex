@@ -13,5 +13,6 @@ defmodule Triviabuzzing.Trivia.Player do
     player
     |> cast(attrs, [:name])
     |> validate_required([:name])
+    |> validate_length(:name, min: 3, max: 32)
   end
 end
